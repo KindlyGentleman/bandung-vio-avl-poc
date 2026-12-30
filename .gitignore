@@ -1,0 +1,20 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+
+# Large downloadable raw geospatial/video inputs (recreated via: python run.py setup)
+data/*.tif
+data/*.mp4
+data/oblique_db*/
+
+# Large rendered videos & frame caches (attached to GitHub Release v1.0.0)
+outputs/*.mp4
+outputs/qa_frames/
+outputs/sim_onboard_smooth/
+outputs/*_keyframes/

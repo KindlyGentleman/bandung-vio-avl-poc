@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  smoke-test:
+    name: Syntax & Core Smoke Test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install lightweight core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy scipy pyproj PyYAML
+
+      - name: Compile-check all Python modules
+        run: |
+          python -B -m compileall -q config.py run.py data_pipeline eval navigation sim tests video_eval viz
+
+      - name: Verify unified CLI help
+        run: python -B run.py --help
+
+      - name: Run core 6-DoF / ESKF / mockup IMU smoke test
+        run: python -B run.py test --quick

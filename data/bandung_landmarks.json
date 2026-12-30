@@ -1,0 +1,78 @@
+{
+  "crs": "EPSG:32748",
+  "enu_origin": {
+    "name": "Masjid Raya Bandung",
+    "lat": -6.9218,
+    "lon": 107.6068,
+    "E0_utm": 788068.567,
+    "N0_utm": 9234105.696,
+    "z0_asl": 705.098
+  },
+  "landmarks": {
+    "yogya_kepatihan": {
+      "name": "Yogya Kepatihan",
+      "category": "commercial",
+      "lat": -6.9236,
+      "lon": 107.6057,
+      "E_utm": 787945.835,
+      "N_utm": 9233907.179,
+      "E_enu": -122.732,
+      "N_enu": -198.517,
+      "Z_dem_asl": 715.45,
+      "Z_dsm_asl": 722.95,
+      "U_dem_enu": 10.35
+    },
+    "the_kings": {
+      "name": "The Kings Shopping Centre",
+      "category": "commercial",
+      "lat": -6.9229,
+      "lon": 107.605,
+      "E_utm": 787868.853,
+      "N_utm": 9233985.064,
+      "E_enu": -199.713,
+      "N_enu": -120.632,
+      "Z_dem_asl": 722.62,
+      "Z_dsm_asl": 730.12,
+      "U_dem_enu": 17.52
+    },
+    "masjid_raya": {
+      "name": "Masjid Raya Bandung",
+      "category": "mosque",
+      "lat": -6.9218,
+      "lon": 107.6061,
+      "E_utm": 787991.16,
+      "N_utm": 9234106.121,
+      "E_enu": -77.407,
+      "N_enu": 0.425,
+      "Z_dem_asl": 711.22,
+      "Z_dsm_asl": 737.22,
+      "U_dem_enu": 6.13
+    },
+    "alun_alun": {
+      "name": "Alun-Alun Bandung",
+      "category": "plaza",
+      "lat": -6.9218,
+      "lon": 107.6071,
+      "E_utm": 788101.741,
+      "N_utm": 9234105.514,
+      "E_enu": 33.174,
+      "N_enu": -0.182,
+      "Z_dem_asl": 704.39,
+      "Z_dsm_asl": 704.39,
+      "U_dem_enu": -0.71
+    },
+    "taman_tegallega": {
+      "name": "Taman Tegallega",
+      "category": "park",
+      "lat": -6.9361,
+      "lon": 107.6014,
+      "E_utm": 787462.756,
+      "N_utm": 9232526.564,
+      "E_enu": -605.811,
+      "N_enu": -1579.132,
+      "Z_dem_asl": 692.49,
+      "Z_dsm_asl": 699.99,
+      "U_dem_enu": -12.6
+    }
+  }
+}

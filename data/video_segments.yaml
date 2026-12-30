@@ -1,0 +1,60 @@
+video_id: lUM1ZNByNR8
+video_url: https://www.youtube.com/watch?v=lUM1ZNByNR8
+video_file: bandung_drone_2026.mp4
+imu_available: false
+label: NO IMU / VIDEO-ONLY
+segments:
+- name: oblique_ascent
+  start_s: 0.0
+  end_s: 89.0
+  mode: oblique
+  description: Oblique ascent over downtown Bandung corridor
+  pitch_deg_range:
+  - -50.0
+  - -20.0
+  haze: mild
+- name: nadir_kepatihan_1
+  start_s: 90.0
+  end_s: 158.0
+  mode: nadir
+  description: Nadir pass over Jl. Kepatihan (pass 1)
+  pitch_deg_range:
+  - -90.0
+  - -78.0
+  haze: low
+- name: oblique_alun_minaret
+  start_s: 159.0
+  end_s: 185.0
+  mode: oblique
+  description: Oblique orbit around Masjid Raya minarets and Alun-Alun
+  pitch_deg_range:
+  - -55.0
+  - -20.0
+  haze: mild
+- name: nadir_kepatihan_2
+  start_s: 186.0
+  end_s: 244.0
+  mode: nadir
+  description: Nadir pass over Jl. Kepatihan (pass 2)
+  pitch_deg_range:
+  - -90.0
+  - -78.0
+  haze: low
+- name: gimbal_tilt_transition
+  start_s: 245.0
+  end_s: 265.0
+  mode: transition
+  description: Gimbal tilt transition from -90 deg to -45 deg
+  pitch_deg_range:
+  - -90.0
+  - -45.0
+  haze: mild
+- name: oblique_tegallega_high
+  start_s: 269.0
+  end_s: 297.0
+  mode: oblique
+  description: High-altitude oblique view toward Taman Tegallega with morning haze
+  pitch_deg_range:
+  - -45.0
+  - -18.0
+  haze: high

@@ -1,0 +1,79 @@
+{
+  "crs": "EPSG:32748",
+  "enu_origin": {
+    "lat": -6.9218,
+    "lon": 107.6068
+  },
+  "landmarks": {
+    "gedung_sate": {
+      "name": "Gedung Sate",
+      "lat": -6.9025,
+      "lon": 107.6188,
+      "category": "government",
+      "e_utm": 789407.303,
+      "n_utm": 9236234.119,
+      "e_enu": 1338.736,
+      "n_enu": 2128.423
+    },
+    "lapang_gasibu": {
+      "name": "Lapang Gasibu",
+      "lat": -6.9003,
+      "lon": 107.6187,
+      "category": "plaza",
+      "e_utm": 789397.582,
+      "n_utm": 9236477.629,
+      "e_enu": 1329.016,
+      "n_enu": 2371.933
+    },
+    "monumen_perjuangan": {
+      "name": "Monumen Perjuangan",
+      "lat": -6.8932,
+      "lon": 107.6186,
+      "category": "monument",
+      "e_utm": 789390.839,
+      "n_utm": 9237263.369,
+      "e_enu": 1322.272,
+      "n_enu": 3157.673
+    },
+    "pasupati_pylon": {
+      "name": "Jembatan Pasupati",
+      "lat": -6.8994,
+      "lon": 107.6062,
+      "category": "bridge",
+      "e_utm": 788015.794,
+      "n_utm": 9236584.799,
+      "e_enu": -52.773,
+      "n_enu": 2479.103
+    },
+    "balubur_baltos": {
+      "name": "Balubur Town Square",
+      "lat": -6.8985,
+      "lon": 107.6085,
+      "category": "commercial",
+      "e_utm": 788270.688,
+      "n_utm": 9236683.0,
+      "e_enu": 202.121,
+      "n_enu": 2577.304
+    },
+    "pasupati_east": {
+      "name": "Pasupati East",
+      "lat": -6.8992,
+      "lon": 107.6165,
+      "category": "bridge",
+      "e_utm": 789154.959,
+      "n_utm": 9236600.691,
+      "e_enu": 1086.392,
+      "n_enu": 2494.995
+    },
+    "taman_cikapayang": {
+      "name": "Taman Cikapayang",
+      "lat": -6.8989,
+      "lon": 107.6129,
+      "category": "park",
+      "e_utm": 788757.027,
+      "n_utm": 9236636.072,
+      "e_enu": 688.461,
+      "n_enu": 2530.376
+    }
+  }
+}

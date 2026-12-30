@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bandung-vio-avl-poc"
+version = "1.0.0"
+description = "GPS-denied UAV Visual-Inertial Odometry (VIO) + Multi-View Satellite Aerial Visual Localization (XFeat, DINOv2 2.5D PnP, 15-state ESKF) over Bandung."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Muhammad Kamal" }]
+keywords = [
+    "visual-inertial-odometry",
+    "gps-denied-navigation",
+    "aerial-visual-localization",
+    "satellite-localization",
+    "uav",
+    "eskf",
+    "xfeat",
+    "dinov2",
+    "pnp",
+    "robotics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Scientific/Engineering :: GIS",
+]
+
+[project.urls]
+Homepage = "https://github.com/KindlyGentleman/bandung-vio-avl-poc"
+Repository = "https://github.com/KindlyGentleman/bandung-vio-avl-poc"
+Issues = "https://github.com/KindlyGentleman/bandung-vio-avl-poc/issues"
+Releases = "https://github.com/KindlyGentleman/bandung-vio-avl-poc/releases"
+
+[tool.setuptools]
+py-modules = ["config", "run"]

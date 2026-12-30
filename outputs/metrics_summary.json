@@ -1,0 +1,308 @@
+{
+  "geospatial": {
+    "crs": "EPSG:32748",
+    "gsd_m_per_px": 0.2964155291285519,
+    "ortho_size_px": [
+      8424,
+      5459
+    ],
+    "dem_source": "Copernicus_GLO30_COG",
+    "dsm_source": "Copernicus_GLO30_COG+OSM_Buildings(25087)",
+    "osm_building_count": 25087,
+    "z0_asl_m": 705.098
+  },
+  "retrieval": {
+    "encoder": "DINOv2 ViT-S/14 + GeM (p=3.0)",
+    "db_views": 456,
+    "n_queries": 18,
+    "recall_at_1_pct": 94.44,
+    "recall_at_5_pct": 100.0,
+    "hit_radius_m": 180.0,
+    "fine_matcher_active": "lighterglue",
+    "oblique_pnp_xy_rmse_m": 0.493,
+    "oblique_pnp_3d_rmse_m": 0.554,
+    "oblique_pnp_availability_pct": 100.0
+  },
+  "sim_positioning": {
+    "camera_mode": "match_video",
+    "duration_s": 105.0,
+    "gps_denied_duration_s": 101.9,
+    "path_length_m": 2281.9,
+    "lidar_nan_samples_above_40m": 783,
+    "gps_aided": {
+      "xy": {
+        "rmse_m": 0.749,
+        "mean_m": 0.673,
+        "median_m": 0.634,
+        "p95_m": 1.198,
+        "max_m": 1.552
+      },
+      "3d_ate": {
+        "rmse_m": 1.264,
+        "mean_m": 1.197,
+        "median_m": 1.294,
+        "p95_m": 1.744,
+        "max_m": 2.127
+      },
+      "rpe_1s_m": 0.498
+    },
+    "vio_only": {
+      "xy": {
+        "rmse_m": 39.577,
+        "mean_m": 26.639,
+        "median_m": 21.592,
+        "p95_m": 95.325,
+        "max_m": 142.23
+      },
+      "3d_ate": {
+        "rmse_m": 39.581,
+        "mean_m": 26.687,
+        "median_m": 21.597,
+        "p95_m": 95.326,
+        "max_m": 142.231
+      },
+      "rpe_1s_m": 14.008
+    },
+    "vio_avl_fused": {
+      "xy": {
+        "rmse_m": 0.513,
+        "mean_m": 0.399,
+        "median_m": 0.307,
+        "p95_m": 1.136,
+        "max_m": 1.961
+      },
+      "3d_ate": {
+        "rmse_m": 0.727,
+        "mean_m": 0.669,
+        "median_m": 0.606,
+        "p95_m": 1.261,
+        "max_m": 2.062
+      },
+      "rpe_1s_m": 0.374
+    },
+    "drift_reduction_xy_pct": 98.7,
+    "drift_reduction_3d_pct": 98.16,
+    "gap_to_gps_xy_m": -0.236,
+    "avl_attempts": 198,
+    "avl_valid": 197,
+    "avl_accepted": 197,
+    "avl_nadir_accepted": 109,
+    "avl_oblique_accepted": 88,
+    "avl_rejected_total": 1,
+    "avl_availability_pct": 99.49,
+    "avl_accept_rate_pct": 99.49,
+    "avl_gate_reject_pct": 0.0,
+    "nadir_mean_latency_ms": 75.27,
+    "oblique_mean_latency_ms": 628.28,
+    "regimes": {
+      "low_vio": {
+        "n_samples": 190,
+        "duration_s": 19.0,
+        "gps_aided": {
+          "rmse_m": 0.473,
+          "mean_m": 0.421,
+          "median_m": 0.474,
+          "p95_m": 0.723,
+          "max_m": 0.822
+        },
+        "vio_only": {
+          "rmse_m": 0.46,
+          "mean_m": 0.413,
+          "median_m": 0.448,
+          "p95_m": 0.744,
+          "max_m": 0.914
+        },
+        "vio_avl": {
+          "rmse_m": 0.46,
+          "mean_m": 0.413,
+          "median_m": 0.448,
+          "p95_m": 0.744,
+          "max_m": 0.914
+        }
+      },
+      "handoff": {
+        "n_samples": 100,
+        "duration_s": 10.0,
+        "gps_aided": {
+          "rmse_m": 0.667,
+          "mean_m": 0.622,
+          "median_m": 0.638,
+          "p95_m": 0.927,
+          "max_m": 0.944
+        },
+        "vio_only": {
+          "rmse_m": 4.057,
+          "mean_m": 2.751,
+          "median_m": 0.945,
+          "p95_m": 8.179,
+          "max_m": 8.495
+        },
+        "vio_avl": {
+          "rmse_m": 0.377,
+          "mean_m": 0.357,
+          "median_m": 0.354,
+          "p95_m": 0.535,
+          "max_m": 0.634
+        }
+      },
+      "high_nadir": {
+        "n_samples": 380,
+        "duration_s": 38.0,
+        "gps_aided": {
+          "rmse_m": 0.879,
+          "mean_m": 0.784,
+          "median_m": 0.905,
+          "p95_m": 1.358,
+          "max_m": 1.552
+        },
+        "vio_only": {
+          "rmse_m": 25.555,
+          "mean_m": 24.217,
+          "median_m": 22.762,
+          "p95_m": 34.264,
+          "max_m": 34.731
+        },
+        "vio_avl": {
+          "rmse_m": 0.557,
+          "mean_m": 0.459,
+          "median_m": 0.384,
+          "p95_m": 1.118,
+          "max_m": 1.516
+        }
+      },
+      "high_oblique": {
+        "n_samples": 350,
+        "duration_s": 35.0,
+        "gps_aided": {
+          "rmse_m": 0.739,
+          "mean_m": 0.703,
+          "median_m": 0.665,
+          "p95_m": 1.049,
+          "max_m": 1.307
+        },
+        "vio_only": {
+          "rmse_m": 62.056,
+          "mean_m": 50.331,
+          "median_m": 32.92,
+          "p95_m": 127.581,
+          "max_m": 142.23
+        },
+        "vio_avl": {
+          "rmse_m": 0.524,
+          "mean_m": 0.339,
+          "median_m": 0.212,
+          "p95_m": 1.392,
+          "max_m": 1.961
+        }
+      }
+    }
+  },
+  "xfeat_vs_sift": {
+    "xfeat": {
+      "availability_pct": 96.43,
+      "n_valid": 27,
+      "mean_latency_ms": 67.31,
+      "fps": 14.86,
+      "mean_inliers": 72.7,
+      "rmse_m": 0.94,
+      "median_err_m": 0.735,
+      "p95_err_m": 1.604
+    },
+    "xfeat_star": {
+      "availability_pct": 82.14,
+      "n_valid": 23,
+      "mean_latency_ms": 66.9,
+      "fps": 14.95,
+      "mean_inliers": 73.1,
+      "rmse_m": 1.048,
+      "median_err_m": 0.773,
+      "p95_err_m": 1.904
+    },
+    "sift": {
+      "availability_pct": 92.86,
+      "n_valid": 26,
+      "mean_latency_ms": 43.32,
+      "fps": 23.08,
+      "mean_inliers": 57.7,
+      "rmse_m": 0.931,
+      "median_err_m": 0.719,
+      "p95_err_m": 1.696
+    }
+  },
+  "youtube_video_eval": {
+    "video_id": "lUM1ZNByNR8",
+    "label": "NO IMU / VIDEO-ONLY",
+    "n_frames_evaluated": 119,
+    "n_frames_localized": 111,
+    "availability_pct": 93.28,
+    "mean_inliers": 37.8,
+    "mean_landmark_err_m": 171.1,
+    "median_landmark_err_m": 133.38,
+    "n_failure_windows": 1,
+    "failure_windows": [
+      {
+        "start_s": 90.0,
+        "end_s": 95.0,
+        "segment": "nadir_kepatihan_1",
+        "n_failed_frames": 3,
+        "reason": "no_match"
+      }
+    ],
+    "segment_summary": {
+      "oblique_ascent": {
+        "mode": "oblique",
+        "n_eval": 36,
+        "n_valid": 35,
+        "availability_pct": 97.22,
+        "mean_inliers": 36.6,
+        "mean_landmark_err_m": 166.17,
+        "median_landmark_err_m": 179.5
+      },
+      "nadir_kepatihan_1": {
+        "mode": "nadir",
+        "n_eval": 28,
+        "n_valid": 25,
+        "availability_pct": 89.29,
+        "mean_inliers": 51.8,
+        "mean_landmark_err_m": 153.67,
+        "median_landmark_err_m": 113.41
+      },
+      "oblique_alun_minaret": {
+        "mode": "oblique",
+        "n_eval": 11,
+        "n_valid": 11,
+        "availability_pct": 100.0,
+        "mean_inliers": 32.4,
+        "mean_landmark_err_m": 80.03,
+        "median_landmark_err_m": 92.1
+      },
+      "nadir_kepatihan_2": {
+        "mode": "nadir",
+        "n_eval": 24,
+        "n_valid": 21,
+        "availability_pct": 87.5,
+        "mean_inliers": 33.0,
+        "mean_landmark_err_m": 149.33,
+        "median_landmark_err_m": 133.38
+      },
+      "gimbal_tilt_transition": {
+        "mode": "transition",
+        "n_eval": 9,
+        "n_valid": 8,
+        "availability_pct": 88.89,
+        "mean_inliers": 30.5,
+        "mean_landmark_err_m": 60.13,
+        "median_landmark_err_m": 63.82
+      },
+      "oblique_tegallega_high": {
+        "mode": "oblique",
+        "n_eval": 11,
+        "n_valid": 11,
+        "availability_pct": 100.0,
+        "mean_inliers": 30.1,
+        "mean_landmark_err_m": 439.73,
+        "median_landmark_err_m": 573.51
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Bandung VIO + Satellite AVL Proof-of-Concept"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Kamal
+    given-names: Muhammad
+    alias: KindlyGentleman
+repository-code: "https://github.com/KindlyGentleman/bandung-vio-avl-poc"
+url: "https://github.com/KindlyGentleman/bandung-vio-avl-poc"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-30"
+keywords:
+  - visual-inertial-odometry
+  - gps-denied-navigation
+  - satellite-localization
+  - aerial-visual-localization
+  - uav
+  - eskf
+  - xfeat
+  - dinov2
+  - pnp
+  - ieee

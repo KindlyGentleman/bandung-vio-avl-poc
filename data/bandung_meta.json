@@ -1,0 +1,44 @@
+{
+  "ortho_path": "data/bandung_gasibu_ortho_utm48s.tif",
+  "ortho_source": "Esri World Imagery",
+  "ortho_zoom": 19,
+  "crs": "EPSG:32748",
+  "width": 8424,
+  "height": 5459,
+  "gsd_x_m": 0.2964155291285519,
+  "gsd_y_m": 0.2964155291285519,
+  "bounds_utm48s": {
+    "left": 787547.0405118112,
+    "bottom": 9235788.011755055,
+    "right": 790044.0449291901,
+    "top": 9237406.144128568
+  },
+  "roi_wgs84": {
+    "lat_min": -6.9065,
+    "lat_max": -6.892,
+    "lon_min": 107.602,
+    "lon_max": 107.6245
+  },
+  "tiles_total": 864,
+  "tiles_failed": 0,
+  "ortho_size_mb": 27.05,
+  "dem_path": "data/bandung_dem_utm48s.tif",
+  "dsm_path": "data/bandung_dsm_utm48s.tif",
+  "dem_source": "Copernicus_GLO30_COG",
+  "dsm_source": "Copernicus_GLO30_COG+OSM_Buildings(25087)",
+  "dem_min_m": 684.68,
+  "dem_max_m": 728.12,
+  "dsm_min_m": 684.68,
+  "dsm_max_m": 794.18,
+  "osm_building_count": 25087,
+  "building_coverage_pct": 39.17,
+  "z0_asl": 705.098,
+  "enu_origin": {
+    "name": "Masjid Raya Bandung",
+    "lat": -6.9218,
+    "lon": 107.6068,
+    "E0_utm": 788068.567,
+    "N0_utm": 9234105.696,
+    "z0_asl": 705.098
+  }
+}

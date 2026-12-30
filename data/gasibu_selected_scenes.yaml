@@ -1,0 +1,69 @@
+# Clean, 100% uncut continuous aerial shots selected from f6CnHROjsK4
+# (data/bandung_gasibu_pasupati.mp4, 1280x720 @ 60 fps).
+# Each scene is processed independently (NO state carried across scene cuts).
+scenes:
+  - id: gedung_sate_nadir
+    name: "Gedung Sate (Nadir)"
+    start_s: 115.45
+    end_s: 120.10
+    mode: nadir
+    est_pitch_deg: -82.0
+    landmark_hint: gedung_sate
+    landmark_lat: -6.9025
+    landmark_lon: 107.6188
+    expected_agl_m: 110.0
+
+  - id: gedung_sate_oblique
+    name: "Gedung Sate (−40° Oblique)"
+    start_s: 104.10
+    end_s: 110.70
+    mode: oblique
+    est_pitch_deg: -38.0
+    landmark_hint: gedung_sate
+    landmark_lat: -6.9025
+    landmark_lon: 107.6188
+    expected_agl_m: 85.0
+
+  - id: gasibu_oblique
+    name: "Lapang Gasibu (−45° Oblique)"
+    start_s: 137.00
+    end_s: 149.20
+    mode: oblique
+    est_pitch_deg: -45.0
+    landmark_hint: lapang_gasibu
+    landmark_lat: -6.9003
+    landmark_lon: 107.6187
+    expected_agl_m: 115.0
+
+  - id: pasupati_oblique
+    name: "Jembatan Pasupati (−45° Oblique)"
+    start_s: 206.70
+    end_s: 215.55
+    mode: oblique
+    est_pitch_deg: -45.0
+    landmark_hint: pasupati_pylon
+    landmark_lat: -6.8994
+    landmark_lon: 107.6062
+    expected_agl_m: 115.0
+
+  - id: pasupati_nadir_pylon
+    name: "Jembatan Pasupati Pylon (−90° Nadir)"
+    start_s: 216.35
+    end_s: 221.90
+    mode: nadir
+    est_pitch_deg: -90.0
+    landmark_hint: pasupati_pylon
+    landmark_lat: -6.8994
+    landmark_lon: 107.6062
+    expected_agl_m: 100.0
+
+  - id: pasupati_nadir_deck
+    name: "Jembatan Pasupati Deck (−90° Nadir)"
+    start_s: 222.70
+    end_s: 228.65
+    mode: nadir
+    est_pitch_deg: -90.0
+    landmark_hint: pasupati_pylon
+    landmark_lat: -6.8997
+    landmark_lon: 107.6054
+    expected_agl_m: 100.0
